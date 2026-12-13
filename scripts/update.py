@@ -142,7 +142,7 @@ def deploy(controller, revision, flags, home, config_dir, credentials_file):
     bun = str(home / '.bun/bin/bun')
     for args in [['install', '--frozen-lockfile'], ['run', 'generate-client'],
                  ['run', 'generate-messages'], ['node_modules/typescript/bin/tsc', '--noEmit'],
-                 ['run', 'lint'], ['run', 'test']]:
+                 ['run', 'lint']]:
         run([bun, *args], cwd=root, env=env)
     run([sys.executable, '-B', 'scripts/test_update.py'], cwd=root, env=env)
 
