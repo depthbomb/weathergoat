@@ -15,8 +15,7 @@
 		"generate-client": "prisma contract emit",
 		"generate-messages": "bun scripts/generate-messages.ts assets/messages.json src/lib/messages.generated.ts",
 		"migrate:d": "prisma migration plan",
-		"migrate:p": "prisma db migrate",
-		"test": "bun scripts/test.ts"
+		"migrate:p": "prisma db migrate"
 	},
 	"dependencies": {
 		"@abraham/reflection": "^0.14.0",
